@@ -1,0 +1,11 @@
+groups:
+  - name: model_quality
+    rules:
+      - alert: ModelF1Low
+        expr: model_f1{dataset="monitoring_drift"} < 0.65
+        for: 20s
+        labels:
+          severity: warning
+        annotations:
+          summary: "CatBoost model quality degraded"
+          description: "Model F1 score is below 0.65"

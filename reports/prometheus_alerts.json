@@ -1,0 +1,1 @@
+{"status":"success","data":{"alerts":[{"labels":{"alertname":"ModelF1Low","dataset":"monitoring_drift","instance":"127.0.0.1:8000","job":"catboost_monitoring","severity":"warning"},"annotations":{"description":"Model F1 score is below 0.65","summary":"CatBoost model quality degraded"},"state":"firing","activeAt":"2026-12-21T10:26:07.872378256Z","value":"5.922651933701657e-01"}]}}
